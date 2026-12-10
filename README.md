@@ -1,17 +1,27 @@
 ## Hi there 👋
+
 My name is Umar Abubakar
 
-<!--
-**Baffancy/baffancy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm an aspiring Cloud Engineer with a background in Computer Science and IT Support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm intrested in:
+
+- Cloud Computing
+- Cubersecurity
+- Aws
+- Networking
+- Linux and Automation
+
+## Currently Learning
+
+- AWS Cloud Engineering
+- Linux and Bash
+- Git and GitHub
+- Cloud Networking
+
+## Connect With Me
+
+- LinkedIn: https://linkedin.com/in/baffancy
+- GitHub: https://github.com/Baffancy
